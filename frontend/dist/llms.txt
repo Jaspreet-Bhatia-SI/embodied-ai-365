@@ -1,0 +1,7 @@
+# Embodied AI & Robotics 365
+
+> Full-stack 365-day learning roadmap and AI tutor platform for mastering Embodied AI, ROS 2, PyTorch, Isaac Sim, and VLA Models.
+
+## Architecture
+- **Frontend (`frontend/`)**: React, Vite, Tailwind CSS timeline dashboard, daily study modal, Pomodoro timer, and AI tutor widget.
+- **Backend (`backend/`)**: FastAPI Python service (`uvicorn main:app --port 8001`) storing study progress and workspace notes.
