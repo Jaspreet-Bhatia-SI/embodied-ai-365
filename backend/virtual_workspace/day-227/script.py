@@ -1,0 +1,4 @@
+# Day 227 Telemetry Script
+robot_name = 'Rover-227'
+battery = 95
+print(f'Robot {robot_name} active on Day 227')
